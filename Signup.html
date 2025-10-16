@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/media.css">
+    <title>Signup</title>
+</head>
+
+<body>
+    <div class="home py-5 position-relative min-vh-100 ">
+        <div class="container d-flex justify-content-center align-items-center flex-column">
+            <div class="content ">
+                <div class="tittle  d-flex justify-content-center align-items-center flex-column py-4">
+                    <h1>
+                        Smart Login System
+                    </h1>
+                </div>
+                <div class="form-floating mb-3">
+                    <input oninput="handlenamevalidation()" type="text" class="form-control" id="nameInput" placeholder="Enter your name">
+                    <label for="nameInput">Enter your name</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input oninput="handleemailvalidation()" type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                    <label for="floatingInput">Enter your email</label>
+                </div>
+                <div class="form-floating">
+                    <input oninput=" handelpasswordvalidation()" type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                    <label for="floatingPassword">Enter your Password</label>
+                </div>
+                         
+                <div class="d-grid gap-2 py-4">
+                   <p id="nameMsg" class=" my-3 fw-bold d-none text-center"></p>
+                    <button class="btn" onclick="addformcontrols()" type="button">Sign Up</button>
+
+                </div>
+                <p class="signup text-center mt-3">
+                    Already have an account?
+                    <a href="login.html" class="fw-semibold text-decoration-none ">Sign in</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="./bootstrap.bundle.min.js"></script>
+    <script src="./JS/main.js"></script>
+</body>
+
+</html>
